@@ -1,0 +1,16 @@
+{
+	"name": "premvasanthkadle-adf-cars-proj",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "southindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "d3f136c2-4e08-43a0-8435-38e8beb12890",
+		"tenantId": "ac6e9d8a-a208-4be3-a4aa-3c053eca4f21"
+	}
+}
